@@ -4,7 +4,7 @@
 
 ---
 
-# 💀 JOHN TIMOTHY // CYBER PROFILE
+# JOHN TIMOTHY // CYBER PROFILE
 
 > STATUS: ACTIVE  
 > ROLE: Computer Science Student  
@@ -12,14 +12,14 @@
 
 ---
 
-## 🧠 ABOUT ME
+## ABOUT ME
 
 Computer Science student focused on **cybersecurity, penetration testing, and secure system development**.  
 I enjoy understanding how systems break so I can build them better and more secure.
 
 ---
 
-## ⚔️ INTEREST MATRIX
+## INTEREST MATRIX
 
 - Cybersecurity Engineering  
 - Penetration Testing & Exploitation  
@@ -30,7 +30,7 @@ I enjoy understanding how systems break so I can build them better and more secu
 
 ---
 
-## 🧪 CURRENT OPERATIONS
+## CURRENT OPERATIONS
 
 ### Persona — AI Wearable Fragrance System
 Role: Security Lead / Pentester  
@@ -82,16 +82,7 @@ Status: Continuous Practice
 
 ---
 
-## 📡 SYSTEM SCAN STATUS
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Carranza-John-Timothy&show_icons=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Carranza-John-Timothy&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 📶 CONNECTION ESTABLISHED
+## Socials
 
 - Email: carranza.timothy12@gmail.com  
 - LinkedIn: https://www.linkedin.com/in/john-timothy-carranza-402494400/
