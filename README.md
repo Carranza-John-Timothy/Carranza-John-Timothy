@@ -1,100 +1,57 @@
-# Hi, I'm John Timothy 👋
-
-Computer Science student focused on cybersecurity, secure development, and hands-on learning.
-
-## Interests
-- Cybersecurity
-- Penetration Testing
-- Network Security
-- Secure Application Development
-- IoT Security
-
-## Current Projects<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Cybersecurity+Focused;Penetration+Testing+%26+Network+Security;Always+Learning+and+Building" />
-</p>
-
-# Hi, I'm John Timothy 👋
-
-Computer Science student focused on cybersecurity, secure development, and hands-on learning. Passionate about network security, penetration testing fundamentals, and building secure systems through practical projects and continuous exploration.
-
----
-
-## Interests
-- Cybersecurity
-- Penetration Testing
-- Network Security
-- Secure Application Development
-- IoT Security
-- Vulnerability Assessment
-
----
-
-## Current Projects
-### Persona — AI Wearable Fragrance System
-- Penetration Tester & Cybersecurity Lead
-- Conducting security assessment for mobile and IoT components
-- Analyzing authentication flows, API security, and data handling
-
-### SHIAGARI — Security-Hardened Learning Platform
-- Implemented secure authentication workflows
-- Applied CSRF protection and session management
-- Developed secure API communication architecture
-
-### CTF Practice
-- Solving challenges on picoCTF and Hack The Box
-- Practicing enumeration, web exploitation, and reverse engineering fundamentals
-
----
-
-## Technologies & Tools
-
-### Languages
-`Python` `C` `C++` `JavaScript` `PHP`
-
-### Cybersecurity & Networking
-`Nmap` `Wireshark` `Burp Suite` `Metasploit` `Cisco Packet Tracer`
-
-### Systems & Platforms
-`Linux` `Kali Linux` `Ubuntu` `Windows` `Git` `Firebase`
-
----
-
-## Currently Learning
-- Web Application Security
-- API Security
-- Vulnerability Assessment
-- Secure Authentication Systems
-- IoT Security Concepts
-
----
-
-## GitHub Stats
-
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Carranza-John-Timothy&show_icons=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Carranza-John-Timothy&layout=compact" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=900&color=00FF9F&center=true&vCenter=true&width=650&lines=Accessing+System...;Decrypting+Profile...;Welcome+John+Timothy;Cybersecurity+Enthusiast+%7C+Pentester+In+Training" />
 </p>
 
 ---
 
-## Connect With Me
-- Email: carranza.timothy12@gmail.com
-- LinkedIn: https://www.linkedin.com/in/john-timothy-carranza-402494400/
+# 💀 JOHN TIMOTHY // CYBER PROFILE
 
-```
-- Persona — AI Wearable Fragrance System
-- SHIAGARI — Security-Hardened Learning Platform
-- CTF Challenges (picoCTF & Hack The Box)
+> `STATUS: ACTIVE`  
+> `ROLE: Computer Science Student`  
+> `FOCUS: Cybersecurity | Penetration Testing | Secure Systems`
 
-## Technologies & Tools
-Python • Linux • Nmap • Wireshark • Burp Suite • Git • Firebase
+---
 
-## Currently Learning
-- Web Application Security
-- Vulnerability Assessment
-- API Security
-- Secure Authentication Systems
+## 🧠 ABOUT ME
 
-## Connect With Me
-- LinkedIn: www.linkedin.com/in/john-timothy-carranza
-- Email: carranza.timothy12@gmail.com
+I am a Computer Science student focused on **offensive and defensive security**, with hands-on experience in penetration testing, network security, and secure application development.  
+I enjoy breaking systems to understand how to build them better.
+
+---
+
+## ⚔️ INTEREST MATRIX
+
+- 🔐 Cybersecurity Engineering  
+- 🕷️ Penetration Testing & Exploitation  
+- 🌐 Network Security & Traffic Analysis  
+- 🧩 Secure Application Design  
+- 📡 IoT Security Research  
+- 🚨 Vulnerability Assessment  
+
+---
+
+## 🧪 CURRENT OPERATIONS
+
+### 🧴 Persona — AI Wearable Fragrance System
+```bash
+Role: Security Lead / Pentester
+Focus: API security, authentication flows, IoT attack surface
+Status: IN PROGRESS
+🛡️ SHIAGARI — Security-Hardened Learning Platform
+Role: Security Implementation
+Focus: Session security, CSRF protection, secure API design
+Status: ACTIVE DEVELOPMENT
+💣 CTF TRAINING
+Platforms: picoCTF | Hack The Box
+Skills: Enumeration | Web Exploitation | Reverse Engineering
+Status: CONSTANT PRACTICE
+🧰 TOOLKIT // EXPLOITATION STACK
+💻 Languages
+🛡️ Cybersecurity Tools
+🧬 Systems
+📡 SYSTEM SCAN STATUS
+<p align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=Carranza-John-Timothy&show_icons=true&theme=tokyonight" /> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Carranza-John-Timothy&layout=compact&theme=tokyonight" /> </p>
+📶 CONNECTION ESTABLISHED
+📧 Email: carranza.timothy12@gmail.com
+🔗 LinkedIn: https://www.linkedin.com/in/john-timothy-carranza-402494400/
+<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9F,100:001F1F&height=120&section=footer"/> </p> ```
