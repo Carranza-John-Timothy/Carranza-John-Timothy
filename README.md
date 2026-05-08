@@ -30,29 +30,6 @@ I enjoy understanding how systems break so I can build them better and more secu
 
 ---
 
-## CURRENT OPERATIONS
-
-### Persona — AI Wearable Fragrance System
-Role: Security Lead / Pentester  
-Focus: API security, authentication flows, IoT attack surface  
-Status: In Progress  
-
----
-
-### SHIAGARI — Security-Hardened Learning Platform
-Role: Security Implementation  
-Focus: Session management, CSRF protection, secure APIs  
-Status: Active Development  
-
----
-
-### CTF TRAINING
-Platforms: picoCTF | Hack The Box  
-Skills: Enumeration | Web Exploitation | Reverse Engineering  
-Status: Continuous Practice  
-
----
-
 ## 🧰 TOOLKIT // EXPLOITATION STACK
 
 ### Languages
