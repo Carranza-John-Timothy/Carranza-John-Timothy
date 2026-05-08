@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm John Timothy 👋
 
-<!--
-**Carranza-John-Timothy/Carranza-John-Timothy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student focused on cybersecurity, secure development, and hands-on learning.
 
-Here are some ideas to get you started:
+## Interests
+- Cybersecurity
+- Penetration Testing
+- Network Security
+- Secure Application Development
+- IoT Security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+- Persona — AI Wearable Fragrance System
+- SHIAGARI — Security-Hardened Learning Platform
+- CTF Challenges (picoCTF & Hack The Box)
+
+## Technologies & Tools
+Python • Linux • Nmap • Wireshark • Burp Suite • Git • Firebase
+
+## Currently Learning
+- Web Application Security
+- Vulnerability Assessment
+- API Security
+- Secure Authentication Systems
+
+## Connect With Me
+- LinkedIn: www.linkedin.com/in/john-timothy-carranza
+- Email: carranza.timothy12@gmail.com
